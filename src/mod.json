@@ -1,0 +1,30 @@
+{
+  "name": "No Run Penalty (Walk Speed Workaround)",
+  "description": "Data-only workaround: buffs WalkVelocity (and optionally matches RunVelocity) so you can walk instead of run and keep defense/block.",
+  "author": "ice133",
+  "version": "1.0",
+  "id": "walk-fast-workaround",
+  "config": [
+    {
+      "id": "walkMult",
+      "name": "Walk speed multiplier",
+      "description": "Multiplier applied to WalkVelocity for all classes.",
+      "type": "number",
+      "defaultValue": 1.5
+    },
+    {
+      "id": "matchRunToWalk",
+      "name": "Set RunVelocity = new WalkVelocity",
+      "description": "If true, running gives no extra speed advantage (still has penalties though).",
+      "type": "boolean",
+      "defaultValue": true
+    },
+    {
+      "id": "runDrainMult",
+      "name": "Run stamina drain multiplier",
+      "description": "Optional: reduce stamina drain while running (1.0 = unchanged).",
+      "type": "number",
+      "defaultValue": 1.0
+    }
+  ]
+}
